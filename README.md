@@ -45,6 +45,7 @@ A window that manages agents. Useful for worktrees, diffs and review queues; the
 usually stop when the app does.
 
 - [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Runs many coding agents in parallel containers with diffs and review built in. 27k stars.
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first manager for Claude Code, Codex and Pi with desktop and mobile notifications. Sessions run in tmux, locally or on an SSH host you supply. Rust, MIT, macOS/Linux and Android companion.
 - [generalaction/emdash](https://github.com/generalaction/emdash) - Desktop app for running several coding agents across git worktrees. 5.7k stars.
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) - Orchestrates parallel Gemini CLI agents across worktrees. 3.7k stars.
 - [eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) - Node-based terminal manager for AI coding agents, backed by tmux. TypeScript. 1.8k stars.
