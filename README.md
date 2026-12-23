@@ -35,6 +35,7 @@ client and the work continues.
 Terminal emulators in their own right, built with agents in mind rather than layered on top
 of an existing terminal.
 
+- [defai-digital/akitty](https://github.com/defai-digital/akitty) - Native terminal with a Rust emulator and persistent local and Linux SSH workspaces. Shared panes can be used from a phone browser while the Mac is awake. Opt-in review covers supported Codex and Claude Code Bash requests. Swift and Rust, MIT, Apple Silicon macOS.
 - [hydraterm/hydra-local](https://github.com/hydraterm/hydra-local) - Desktop terminal where a PTY daemon owns the sessions and the grid, so closing the app leaves agents running and reattachment is exact. Reads the session stores Claude Code, Codex, Copilot and Cursor already keep on disk, so prior conversations are listed and resumable on first launch. Remote access dials out rather than using SSH, so a browser or phone works with no inbound port. Rust + wgpu, Apache-2.0, macOS/Linux. 9 stars.
 - [wezterm/wezterm](https://github.com/wezterm/wezterm) - GPU-accelerated terminal emulator with its own multiplexer, scriptable in Lua. Not agent-aware, but a common host for agent work. Rust. 28.9k stars.
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Agentic development environment built as a terminal replacement, with blocks, AI commands and a proprietary core. Rust, AGPL-3.0. 65k stars.
